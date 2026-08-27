@@ -1,0 +1,7 @@
+{
+  "name": "ShopMate AI",
+  "description": "Production-quality AI Shopping Assistant for smart product discovery, natural language search, comparison, and personalized recommendations powered by Gemini.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

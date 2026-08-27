@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #fafafa;
+    --bg-panel: #ffffff;
+    --bg-card: #ffffff;
+    --bg-well: #f4f4f5;
+    --border-subtle: rgba(0, 0, 0, 0.08);
+  }
+
+  .dark {
+    --bg-canvas: #09090b;
+    --bg-panel: #0e0e11;
+    --bg-card: #121217;
+    --bg-well: #1c1c24;
+    --border-subtle: rgba(255, 255, 255, 0.06);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: #f8fafc;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom Utilities for Sophisticated Dark Theme */
+.dark-canvas {
+  background-color: #09090b;
+}
+
+.dark-panel {
+  background-color: #0e0e11;
+}
+
+.dark-card {
+  background-color: #121217;
+}
+
+.dark-well {
+  background-color: #1c1c24;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
